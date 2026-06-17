@@ -1,0 +1,56 @@
+{
+  "wallets": [
+    {
+      "id": "1781738202409-7390",
+      "name": "fffffff",
+      "balances": {
+        "USD": 90
+      },
+      "transactions": [
+        {
+          "id": "1781738574470-1051",
+          "type": "add",
+          "symbol": "USD",
+          "amount": 100,
+          "description": "deposit",
+          "date": "2026-06-17T23:22:54.470Z"
+        },
+        {
+          "id": "1781738577198-4495",
+          "type": "remove",
+          "symbol": "USD",
+          "amount": -10,
+          "description": "withdraw",
+          "date": "2026-06-17T23:22:57.198Z"
+        }
+      ],
+      "createdAt": "2026-06-17T23:16:42.409Z"
+    },
+    {
+      "id": "1781738364158-9011",
+      "name": "Chocolate",
+      "balances": {
+        "USD": 4999999990
+      },
+      "transactions": [
+        {
+          "id": "1781738595294-7033",
+          "type": "add",
+          "symbol": "USD",
+          "amount": 5000000000,
+          "description": "deposit",
+          "date": "2026-06-17T23:23:15.294Z"
+        },
+        {
+          "id": "1781738597865-93",
+          "type": "remove",
+          "symbol": "USD",
+          "amount": -10,
+          "description": "withdraw",
+          "date": "2026-06-17T23:23:17.865Z"
+        }
+      ],
+      "createdAt": "2026-06-17T23:19:24.158Z"
+    }
+  ]
+}
